@@ -1,0 +1,17 @@
+{
+  "number": 104,
+  "name": "swift-notes-matcher",
+  "title": "Swift Notes Matcher",
+  "niche": "offline consultant field notes",
+  "target_user": "mobile learners",
+  "primary_skill": "Swift and SwiftUI",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "swift",
+  "kind": "swift",
+  "workflow": "rank candidates to needs using transparent feature overlap for offline consultant field notes.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain swift-notes addresses offline consultant field notes; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 11,
+  "workflow_index": 4
+}
